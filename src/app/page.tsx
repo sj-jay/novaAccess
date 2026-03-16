@@ -276,8 +276,8 @@ export default function Home() {
                 },
                 {
                   step: "2",
-                  title: "4 Agents Analyze",
-                  description: "The Orchestrator routes your request to the right agents. They work in parallel — analyzing content, indexing elements, preparing voice interaction.",
+                  title: "AI Agents Analyze",
+                  description: "The Orchestrator routes your request to the right agents — Nova 2 Lite for reasoning, Embeddings for search, Sonic for voice, and Act for automation.",
                 },
                 {
                   step: "3",

@@ -147,12 +147,15 @@ export async function generateEmbeddings(
   if (request.texts) {
     for (const text of request.texts) {
       const requestBody = {
-        schemaVersion: "1",
+        schemaVersion: "nova-multimodal-embed-v1",
         taskType: "SINGLE_EMBEDDING",
         singleEmbeddingParams: {
           embeddingPurpose: "GENERIC_INDEX",
           embeddingDimension: 1024,
-          text,
+          text: {
+            truncationMode: "END",
+            value: text,
+          },
         },
       };
 
@@ -173,14 +176,17 @@ export async function generateEmbeddings(
   if (request.images) {
     for (const img of request.images) {
       const requestBody = {
-        schemaVersion: "1",
+        schemaVersion: "nova-multimodal-embed-v1",
         taskType: "SINGLE_EMBEDDING",
         singleEmbeddingParams: {
           embeddingPurpose: "GENERIC_INDEX",
           embeddingDimension: 1024,
           image: {
-            inputImage: img.base64,
-            mediaType: img.mediaType,
+            detailLevel: "STANDARD_IMAGE",
+            format: img.mediaType.replace("image/", "") as string,
+            source: {
+              bytes: img.base64,
+            },
           },
         },
       };

@@ -84,7 +84,10 @@ ${pageContent.slice(0, 15000)}`,
         moderate: parsed.issues?.filter((i: AccessibilityIssue) => i.severity === "moderate").length ?? 0,
         minor: parsed.issues?.filter((i: AccessibilityIssue) => i.severity === "minor").length ?? 0,
       },
-      issues: parsed.issues ?? [],
+      issues: (parsed.issues ?? []).map((issue: AccessibilityIssue, i: number) => ({
+        ...issue,
+        id: issue.id || `issue-${i}`,
+      })),
       summary: parsed.summary ?? "Analysis complete.",
       improvements: parsed.improvements ?? [],
     };

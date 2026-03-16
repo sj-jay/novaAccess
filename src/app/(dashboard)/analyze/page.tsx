@@ -14,6 +14,7 @@ import {
   Lightbulb,
   Sparkles,
   Zap,
+  Mic,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -162,7 +163,6 @@ export default function AnalyzePage() {
 
       updateAgent("content-interpreter", "acting", "Analyzing accessibility...");
       updateAgent("semantic-indexer", "acting", "Indexing page elements...");
-      updateAgent("page-explorer", "thinking", "Mapping interactive elements...");
 
       if (!response.ok) throw new Error("Analysis failed");
 
@@ -170,7 +170,6 @@ export default function AnalyzePage() {
 
       updateAgent("content-interpreter", "done", "Analysis complete");
       updateAgent("semantic-indexer", "done", `Indexed ${data.report?.totalIssues ?? 0} elements`);
-      updateAgent("page-explorer", "done", "Element mapping complete");
 
       setReport(data.report);
     } catch {
@@ -178,7 +177,6 @@ export default function AnalyzePage() {
 
       await new Promise((r) => setTimeout(r, 800));
       updateAgent("semantic-indexer", "acting", "Indexing page elements...");
-      updateAgent("page-explorer", "thinking", "Mapping interactive elements...");
 
       await new Promise((r) => setTimeout(r, 700));
 
@@ -294,7 +292,6 @@ export default function AnalyzePage() {
 
       updateAgent("content-interpreter", "done", "Analysis complete");
       updateAgent("semantic-indexer", "done", "Indexed 12 issues");
-      updateAgent("page-explorer", "done", "Element mapping complete");
 
       setReport(demoReport);
     } finally {
@@ -364,7 +361,7 @@ export default function AnalyzePage() {
                 </div>
                 <div>
                   <p className="font-medium">Analyzing {url}</p>
-                  <p className="text-sm text-muted-foreground mt-1">4 Nova agents working in parallel...</p>
+                  <p className="text-sm text-muted-foreground mt-1">Nova 2 Lite + Embeddings analyzing page...</p>
                 </div>
               </div>
             </div>
@@ -433,6 +430,28 @@ export default function AnalyzePage() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">{report.summary}</p>
+                </CardContent>
+              </Card>
+
+              {/* Voice Navigation CTA */}
+              <Card className="border-primary/20 bg-primary/5">
+                <CardContent className="p-4 flex items-center justify-between">
+                  <div className="flex items-center gap-3">
+                    <Mic className="h-5 w-5 text-primary" />
+                    <div>
+                      <p className="text-sm font-medium">Voice Navigate This Page</p>
+                      <p className="text-xs text-muted-foreground">Use voice commands to explore and interact with this page</p>
+                    </div>
+                  </div>
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="gap-2 border-primary/30 text-primary hover:bg-primary/10"
+                    onClick={() => window.location.href = `/voice?url=${encodeURIComponent(report.url)}`}
+                  >
+                    Open Voice Navigator
+                    <ArrowRight className="h-3.5 w-3.5" />
+                  </Button>
                 </CardContent>
               </Card>
 

@@ -60,7 +60,7 @@ Accessible Web Experience
 npm install
 
 # Configure environment
-cp .env.local.example .env.local
+cp .env.local .env.local
 # Edit .env.local with your AWS credentials and Nova Act API key
 
 # Run development server

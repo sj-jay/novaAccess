@@ -1,0 +1,134 @@
+Amazon Nova AI Hackathon
+Build your way with Amazon Nova
+Edit project
+Create project
+Import from portfolio
+Who can participate
+Ages 18+ only
+Specific countries/territories excluded
+View full rules
+22 more hours to deadline
+View schedule
+
+Deadline
+
+Mar 17, 2026 @ 9:00am GMT+9
+Online
+Public
+$40,000 in cash	13210 participants
+Amazon
+Devpost icon rgb30px
+Managed by Devpost
+Machine Learning/AI Beginner Friendly Social Good
+
+Welcome to the Amazon Nova AI Hackathon!
+Amazon Nova is a portfolio of foundation models and services that deliver frontier intelligence and industry-leading price performance. This is your chance to invent with freedom and build with Nova’s capabilities, including advanced reasoning, tool use, multimodal understanding, voice AI, and UI workflow automation.
+
+Nova 2 Lite, a fast, cost-effective reasoning model for everyday tasks.
+
+Nova 2 Sonic, a speech-to-speech model for conversational AI.
+
+Nova Act is a service to build and manage fleets of agents for automating production UI workflows with high reliability.
+
+Nova multimodal embeddings: A state-of-the-art multimodal embedding model.
+
+Join and build innovative Gen AI applications using Amazon Nova!
+
+
+Why Participate?
+Innovate with Next-Gen AI. Explore the frontiers of generative AI and apply Nova's differentiated features to solve real-world problems.
+
+Real-World Impact. Develop solutions that deliver measurable value for businesses or create meaningful benefits for communities.
+
+Compete for Prizes. With a prize pool of $40,000 in cash and $55,000 in AWS credits, your innovative projects could earn significant rewards.
+
+Learn and Grow. Access dedicated resources, code examples, technical documentation, virtual workshops, and office hours to support your journey.
+
+Showcase Your Skills. Gain recognition for your expertise and show everyone your hard work.
+
+
+Get Started
+Amazon Nova 2 developer guide for foundation models and for Nova Act
+
+Amazon Nova website
+
+More Resources to help you!
+
+Requirements
+What to Build
+Build a generative AI application using Amazon Nova on AWS. We encourage submissions that reflect one of the following focus areas. You may use any preferred services, frameworks (such as Strands Agents, LangChain), and tools (such as MCP, A2A), but your core solution must use a Nova foundation model (such as Nova 2 Lite, Nova 2 Sonic, multimodal Embedding) and/or the Nova Act service.
+
+Agentic AI: Build solutions where agents use Amazon Nova reasoning capabilities to tackle complex, real-world problems.
+
+Multimodal Understanding: Create rich multimodal applications that understand and/or generate across text, documents, speech, images, or video using Nova.
+
+UI Automation: Build Nova Act-powered agents that automate real-world workflows across web applications.
+
+Voice AI: Create real-time conversational voice experiences using Nova 2 Sonic.
+
+Freestyle: If your project doesn’t fit into the above categories, submit it under the Freestyle category.
+
+
+What to Submit
+Submitter Type: Individual (student or professional), Team (student or professional), Organization
+
+Category: Agentic AI, Multimodal Understanding, UI Automation, Voice AI, Freestyle
+
+Text description: A brief summary of your project, its purpose, and how it leverages Amazon Nova foundation models
+
+Demo Video (Approx. 3 minutes): Upload a short video showcasing your project in action. Please include the hashtag #AmazonNova
+
+Code repo: Share link to your project’s code repository (e.g., Github). You can share a public or private repository - if private, please share access with testing@devpost.com and Amazon-Nova-hackathon@amazon.com
+
+Bonus Prize:
+
+A published blog post on builder.aws.com covering how your project can positively affect your target community. Discuss the potential benefits, envisioned real-world application, and any plans for encouraging adoption
+
+See Official Rules for Details
+
+Please take the feedback survey after completing your project for a chance at $50 cash
+
+Prizes
+$40,000+ in prizes+ other prizes
+First Prize Overall
+$15,000 in cash
+1 winner
+$5,000 in AWS Credits
+
+Second Place Overall
+$7,000 in cash
+1 winner
+$5,000 in AWS Credits
+
+Best of Agentic System
+$3,000 in cash
+1 winner
+$5,000 in AWS Credits
+
+Best of Multimodal Understanding
+$3,000 in cash
+1 winner
+$5,000 in AWS Credits
+
+Best of UI Automation
+$3,000 in cash
+1 winner
+$5,000 in AWS Credits
+
+Best of Voice AI
+$3,000 in cash
+1 winner
+$5,000 in AWS Credits
+
+Best Student App
+$3,000 in cash
+1 winner
+$5,000 in AWS Credits
+
+Bonus Blog Post Prize
+100 winners
+$200 in AWS Credits
+
+Feedback Prize
+$50 in cash
+60 winners

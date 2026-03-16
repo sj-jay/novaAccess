@@ -9,7 +9,7 @@ export const NOVA_CONFIG = {
     // Input: Text, Image, Video | Output: Text | Streaming: Yes
     // Uses cross-region inference profiles
     nova2Lite: {
-      modelId: "amazon.nova-2-lite-v1:0",
+      modelId: "us.amazon.nova-2-lite-v1:0",
       description: "Cost-effective reasoning for page analysis, alt-text generation, and accessibility insights",
       maxTokens: 4096,
     },
